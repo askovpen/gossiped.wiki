@@ -13,3 +13,4 @@ Left, Right | Prev, Next Message
 Ctrl-K, Alt-K | Show/Hide Kludges
 Esc | Exit to `Area List`
 <, > | First, Last message
+Ctrl-G | Move to message number
