@@ -1,8 +1,13 @@
-- [x] Make readable Areas
-- [x] Writing LastReads
-- [ ] Make Message Edit Form
-- [ ] Saving Messages
-  - [ ] MSG
-  - [ ] Squish
-  - [ ] Jam
-- [ ] https://goreportcard.com/report/github.com/askovpen/goated
+- AreaList
+  - [ ] PageUp/PageDown
+- Read Messages
+  - [x] Writing LastReads
+  - [ ] Threads support
+- Write Messages
+  - [ ] Make Message Edit Form
+  - [ ] Saving Messages
+    - [ ] MSG
+    - [ ] Squish
+    - [ ] Jam
+- Misc
+  - [ ] https://goreportcard.com/report/github.com/askovpen/goated
