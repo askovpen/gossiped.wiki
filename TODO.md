@@ -3,6 +3,7 @@
 - Read Messages
   - [x] Writing LastReads
   - [ ] Threads support
+  - [ ] Fix DateArrived Bug
 - Write Messages
   - [ ] Make Message Edit Form
   - [ ] Saving Messages
