@@ -16,3 +16,8 @@ Key | Action
 <kbd>Ctrl-G</kbd> | Move to message number
 <kbd>Ins</kbd> | Add new Message
 <kbd>Ctrl-Q</kbd><kbd>Alt-Q</kbd> | Answer Message
+
+### Message Edit:
+Key | Action
+----|------
+<kbd>F2</kbd> | Save Message
