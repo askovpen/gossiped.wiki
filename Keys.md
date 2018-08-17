@@ -2,16 +2,16 @@
 
 Key | Action
 ----|------
-Up, Down | Move Up, Down
-Esc | Exit Program
-Right, Enter | View Echo
+<kbd>Up</kbd> <kbd>Down</kbd> | Move Up, Down
+<kbd>Esc</kbd> | Exit Program
+<kbd>Right</kbd> <kbd>Enter</kbd> | View Echo
 
 ### Message View:
 Key | Action
 ----|------
-Left, Right | Prev, Next Message
-Ctrl-K, Alt-K | Show/Hide Kludges
-Esc | Exit to `Area List`
-<, > | First, Last message
-Ctrl-G | Move to message number
-Ins | Add new Message
+<kbd>Left</kbd> <kbd>Right</kbd> | Prev, Next Message
+<kbd>Ctrl-K</kbd> <kbd>Alt-K</kbd> | Show/Hide Kludges
+<kbd>Esc</kbd> | Exit to `Area List`
+<kbd><</kbd> <kbd>></kbd> | First, Last message
+<kbd>Ctrl-G</kbd> | Move to message number
+<kbd>Ins</kbd> | Add new Message
