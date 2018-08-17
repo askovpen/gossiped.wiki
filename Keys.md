@@ -15,3 +15,4 @@ Key | Action
 <kbd><</kbd> <kbd>></kbd> | First, Last message
 <kbd>Ctrl-G</kbd> | Move to message number
 <kbd>Ins</kbd> | Add new Message
+<kbd>Ctrl-Q</kbd><kbd>Alt-Q</kbd> | Answer Message
