@@ -2,7 +2,7 @@
 
 Key | Action
 :--:|------
-<kbd>Up</kbd><br/><kbd>Down</kbd> | Move Up, Down
+<kbd>Up</kbd><br/><kbd>Down</kbd><br/><kbd>PgUp</kbd><br/><kbd>PgDn</kbd> | Move Up, Down
 <kbd>Esc</kbd> | Exit Program
 <kbd>Right</kbd><br/><kbd>Enter</kbd> | View Echo
 
