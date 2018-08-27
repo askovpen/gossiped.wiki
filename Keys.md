@@ -14,7 +14,7 @@ Key | Action
 <kbd>Esc</kbd> | Exit to `Area List`
 <kbd><</kbd><br/><kbd>></kbd> | First, Last message
 <kbd>Ctrl</kbd>+<kbd>G</kbd> | Move to message number
-<kbd>Ins</kbd> | Add new Message
+<kbd>Ins</kbd><br/><kbd>Ctrl</kbd>+<kbd>I</kbd> | Add new Message
 <kbd>Ctrl</kbd>+<kbd>Q</kbd><br/><kbd>Alt</kbd>+<kbd>Q</kbd><br/><kbd>F3</kbd> | Answer Message
 
 ### Message Edit:
