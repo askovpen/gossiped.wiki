@@ -16,7 +16,7 @@ Key | Action
 <kbd>Ctrl</kbd>+<kbd>G</kbd> | Move to message number
 <kbd>Ins</kbd><br/><kbd>Ctrl</kbd>+<kbd>I</kbd> | Add new Message
 <kbd>Ctrl</kbd>+<kbd>Q</kbd><br/><kbd>Alt</kbd>+<kbd>Q</kbd><br/><kbd>F3</kbd> | Answer Message
-
+<kbd>Ctrl</kbd>+<kbd>L</kbd><br/><kbd>Alt</kbd>+<kbd>L</kbd>| List messages in area
 ### Message Edit:
 Key | Action
 :--:|------
